@@ -1,5 +1,3 @@
-[![Documentation checks](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml/badge.svg)](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml)
-
 <a id="top"></a>
 
 <div align="center">
@@ -8,7 +6,8 @@
   <img src="assets/logo.svg" alt="Logo PCperso" width="104" />
 </a>
 
-# ⚡ PCperso — v2.2.0
+# ⚡ PCperso v2.2.0
+[![Documentation checks](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml/badge.svg)](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml)
 ### Le guide francophone pour choisir, monter et configurer son PC Gamer
 
 **De l’idée au premier démarrage :** composants, compatibilité, montage, BIOS/UEFI, système, diagnostic et entretien — expliqués avec méthode, sans jargon inutile.
