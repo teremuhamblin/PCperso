@@ -1,3 +1,5 @@
+[![Documentation checks](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml/badge.svg)](https://github.com/teremuhamblin/PCperso/actions/workflows/documentation-checks.yml)
+
 <a id="top"></a>
 
 <div align="center">
@@ -11,11 +13,15 @@
 
 **De l’idée au premier démarrage :** composants, compatibilité, montage, BIOS/UEFI, système, diagnostic et entretien — expliqués avec méthode, sans jargon inutile.
 
+---
+
 [![Version](https://img.shields.io/badge/Version-v2.2.0-2563EB?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/teremuhamblin/PCperso/releases/tag/v2.2.0)
 [![Guide](https://img.shields.io/badge/Guide-PC_Gamer_de_A_%C3%A0_Z-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white)](#sommaire)
 [![Langue](https://img.shields.io/badge/Langue-Fran%C3%A7ais-0d1117?style=for-the-badge)](#top)
 [![Public](https://img.shields.io/badge/Public-D%C3%A9butants_%26_Passionn%C3%A9s-0d1117?style=for-the-badge)](#apropos)
 [![GitHub stars](https://img.shields.io/github/stars/teremuhamblin/PCperso?style=for-the-badge&logo=github&color=DC2626)](https://github.com/teremuhamblin/PCperso/stargazers)
+
+---
 
 [**✨ Nouveautés**](#nouveautes) · [**🧭 Parcours**](#parcours) · [**📚 Sommaire**](#sommaire) · [**🧰 Outils**](#outils) · [**🛡️ Sécurité**](#securite) · [**🩺 Diagnostic**](#diagnostic) · [**🤝 Contribution**](#entraide)
 
