@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.md text diff=markdown
+*.ps1 text eol=crlf
+*.svg text
+*.csv text eol=lf

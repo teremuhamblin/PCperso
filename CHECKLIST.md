@@ -121,7 +121,7 @@ Cette checklist vous accompagne pas à pas, de la vérification de votre panier 
 
 ## Phase 6 : Installation de Windows, pilotes et logiciels
 
-> Références : [Windows, pilotes et tests](guide/05-windows-pilotes-et-tests.md) · [Documentation scripts](scripts/README.md) · [Script pack logiciels](scripts/pack-logiciels-pc-neuf.ps1)
+> Références : [Windows, pilotes et tests](guide/05-windows-pilotes-et-tests.md) · [Documentation scripts](scripts/README.md) · [Script pack logiciels](scripts/pack_logiciels_pc_neuf.ps1)
 
 - [ ] **Installation propre de Windows** :
   - [ ] Démarrage sur la clé USB bootable.
@@ -135,7 +135,7 @@ Cette checklist vous accompagne pas à pas, de la vérification de votre panier 
   - [ ] Pilotes Audio et Réseau mis à jour si besoin.
 - [ ] **Installation des logiciels essentiels** :
   - [ ] Consulter [`scripts/README.md`](scripts/README.md) (prérequis et politique d'exécution PowerShell).
-  - [ ] Vérifier / adapter puis exécuter [`scripts/pack-logiciels-pc-neuf.ps1`](scripts/pack-logiciels-pc-neuf.ps1).
+  - [ ] Vérifier / adapter puis exécuter [`scripts/pack_logiciels_pc_neuf.ps1`](scripts/pack_logiciels_pc_neuf.ps1).
 
 ---
 

@@ -6,38 +6,12 @@
   <img src="assets/logo.svg" alt="Logo PCperso" width="104" />
 </a>
 
-# ⚡ PCperso — v2.1 Candidate
-# PCperso — Index de la documentation
-
-Documentation du dépôt, organisée par thème.
-
-</div>
-
-## Pilotage du projet
-
-- [Changelog](CHANGELOG.md) — changements documentés.
-- [Roadmap](ROADMAP.md) — stabilisation v2.2 et prochaines décisions.
-- [Tasks](TASKS.md) — contrôles à effectuer avant publication stable.
-- [Structure](STRUCTURE.md) — arborescence du dépôt.
-- [Index assemblage](ASSEMBLAGES.md) — parcours de montage par chapitre.
-- [Préparation de release v2.2](release-v2.2.0/README.md) — modèles à finaliser et publier manuellement.
-
-## Ressources
-
-- [Guide principal](../README.md)
-- [Chapitres de montage](../guide/README.md)
-- [Outils pratiques](../outils/README.md)
-- [Scripts](../scripts/README.md)
-- [Checklist](../CHECKLIST.md)
-
-> Les contenus techniques doivent être vérifiés auprès des fabricants avant achat ou intervention. Les scripts doivent être lus et compris avant exécution.
-
-
+# ⚡ PCperso — v2.2.0
 ### Le guide francophone pour choisir, monter et configurer son PC Gamer
 
 **De l’idée au premier démarrage :** composants, compatibilité, montage, BIOS/UEFI, système, diagnostic et entretien — expliqués avec méthode, sans jargon inutile.
 
-[![Version](https://img.shields.io/badge/Version-v2.1_Candidate-2563EB?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/teremuhamblin/PCperso/releases/tag/v2.1-Candidate)
+[![Version](https://img.shields.io/badge/Version-v2.2.0-2563EB?style=for-the-badge&logo=semver&logoColor=white)](https://github.com/teremuhamblin/PCperso/releases/tag/v2.2.0)
 [![Guide](https://img.shields.io/badge/Guide-PC_Gamer_de_A_%C3%A0_Z-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white)](#sommaire)
 [![Langue](https://img.shields.io/badge/Langue-Fran%C3%A7ais-0d1117?style=for-the-badge)](#top)
 [![Public](https://img.shields.io/badge/Public-D%C3%A9butants_%26_Passionn%C3%A9s-0d1117?style=for-the-badge)](#apropos)
@@ -72,9 +46,9 @@ Documentation du dépôt, organisée par thème.
 ---
 
 <a id="nouveautes"></a>
-## ✨ Édition v2.1 Candidate
+## ✨ Édition v2.2.0
 
-La v2.1 Candidate met en avant les ressources déjà présentes dans le dépôt et clarifie la navigation du guide. **Candidate ne signifie pas validation finale** : le contenu, les liens, les consignes matérielles et les ressources doivent être relus avant toute annonce de version stable.
+La v2.2.0 fiabilise le dépôt : liens vérifiés automatiquement, navigation réparée, gouvernance complète et workflows à jour. Le contenu matériel reste à vérifier auprès des fabricants avant tout achat.
 
 - **Navigation plus cohérente :** accès aux guides, outils, scripts et documents de suivi réellement présents dans le dépôt.
 - **Aide au choix :** configurations types, vérificateur de compatibilité et guide d’upgrade disponibles dans `outils/`.
@@ -252,7 +226,7 @@ Consulte [`LICENSE`](./LICENSE) pour les conditions applicables à la réutilisa
 
 <div align="center">
 
-**PCperso v2.1 Candidate** · Un guide communautaire pour monter son PC avec méthode  
+**PCperso v2.2.0** · Un guide communautaire pour monter son PC avec méthode  
 [⬆️ Retour en haut](#top)
 
 </div>

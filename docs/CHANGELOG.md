@@ -4,7 +4,7 @@ Les entrées décrivent les changements réellement documentés dans le dépôt.
 
 ---
 
-## [v2.2.0 — préparation Candidate] — 2026-11-26
+## [v2.2.0] — 2026-12-29
 
 ### Ajouté
 - Script Python autonome de vérification des liens locaux Markdown.
@@ -16,8 +16,14 @@ Les entrées décrivent les changements réellement documentés dans le dépôt.
 - Roadmap et suivi de tâches recentrés sur la traçabilité, la sécurité et la qualité éditoriale.
 - Modèles de contribution et de Pull Request enrichis avec une checklist de validation.
 
+### Corrigé (29 décembre 2026)
+- README réparé : bloc d'index inséré par erreur retiré, version alignée sur v2.2.0.
+- Liens cassés corrigés (script PowerShell dans la checklist) : le contrôle des liens passe.
+- Placeholder du titulaire de licence remplacé par `teremuhamblin`.
+- Gouvernance complétée : `SECURITY.md`, `CODEOWNERS`, Dependabot, `.editorconfig`, `.gitattributes`.
+- Workflow mis à jour (`actions/checkout@v7`, Ubuntu uniquement).
+
 ### À ne pas confondre
-- La v2.2 Stable **n’est pas déclarée publiée** par ces changements.
 - Aucun audit matériel, test externe ou revue indépendante n’est revendiqué ici.
 
 ---
