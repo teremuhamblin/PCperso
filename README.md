@@ -235,3 +235,10 @@ Consulte [`LICENSE`](./LICENSE) pour les conditions applicables à la réutilisa
 [⬆️ Retour en haut](#top)
 
 </div>
+
+## 🌡️ Diagnostic thermique et stabilité
+
+- Mesurer les températures en charge réelle (jeu ou test de stabilité de 20 minutes), pas au repos : noter CPU, GPU, SSD et température ambiante.
+- Vérifier d'abord le flux d'air (sens des ventilateurs, filtres, câbles) avant de changer la pâte thermique ou les courbes de ventilation.
+- Après activation du profil mémoire (EXPO/XMP), lancer un test mémoire complet : une instabilité RAM se manifeste souvent par des crashs aléatoires en jeu.
+- Ne modifier qu'un paramètre à la fois (tension, fréquence, courbe) et consigner le résultat, pour pouvoir revenir en arrière proprement.
